@@ -1,0 +1,20 @@
+# Test dependencies for Clinical Trial Chatbot Test Suite
+
+# Core testing framework
+pytest==7.4.3
+pytest-asyncio==0.21.1
+pytest-xdist==3.5.0
+pytest-html==4.1.1
+pytest-cov==4.1.0
+
+# Property-based testing
+hypothesis==6.92.1
+
+# HTTP client for API testing
+requests==2.31.0
+
+# Data validation
+pydantic==2.5.2
+
+# Test utilities
+faker==20.1.0

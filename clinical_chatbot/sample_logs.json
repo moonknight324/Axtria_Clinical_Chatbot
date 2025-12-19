@@ -1,0 +1,132 @@
+{
+  "metrics": {
+    "total_turns": 12,
+    "clarifications_asked": 2,
+    "unknown_responses": 1,
+    "doc_queries": 2,
+    "excel_queries": 8,
+    "both_queries": 1
+  },
+  "turns": [
+    {
+      "timestamp": "2024-01-15T10:30:45.123456",
+      "session_id": "abc123def456",
+      "user_message": "What's the recommended dose for Metformin?",
+      "source_used": "Pharma_Clinical_Trial_AllDrugs.xlsx",
+      "retrieved_count": 25,
+      "clarification_asked": false,
+      "is_unknown": false,
+      "response_preview": "The recommended dose for Metformin is: 500 mg daily, 850 mg daily, 1000 mg twice daily."
+    },
+    {
+      "timestamp": "2024-01-15T10:31:12.234567",
+      "session_id": "abc123def456",
+      "user_message": "What about dosing frequency for that?",
+      "source_used": "Pharma_Clinical_Trial_AllDrugs.xlsx",
+      "retrieved_count": 25,
+      "clarification_asked": false,
+      "is_unknown": false,
+      "response_preview": "Dosing frequency for Metformin: 500 mg daily, 850 mg daily, 1000 mg twice daily."
+    },
+    {
+      "timestamp": "2024-01-15T10:32:05.345678",
+      "session_id": "xyz789ghi012",
+      "user_message": "What AEs are reported for Pembrolizumab in melanoma?",
+      "source_used": "Pharma_Clinical_Trial_AllDrugs.xlsx",
+      "retrieved_count": 25,
+      "clarification_asked": false,
+      "is_unknown": false,
+      "response_preview": "Adverse events reported for Pembrolizumab in melanoma: fatigue, rash, pruritus, diarrhea, nausea, decreased appetite, arthralgia."
+    },
+    {
+      "timestamp": "2024-01-15T10:32:45.456789",
+      "session_id": "xyz789ghi012",
+      "user_message": "How severe are these?",
+      "source_used": "Pharma_Clinical_Trial_AllDrugs.xlsx",
+      "retrieved_count": 25,
+      "clarification_asked": false,
+      "is_unknown": false,
+      "response_preview": "Severity levels for Pembrolizumab adverse events: mild, moderate, severe."
+    },
+    {
+      "timestamp": "2024-01-15T10:33:30.567890",
+      "session_id": "def456jkl789",
+      "user_message": "For Imatinib, how severe are common hematological AEs?",
+      "source_used": "Pharma_Clinical_Trial_AllDrugs.xlsx",
+      "retrieved_count": 25,
+      "clarification_asked": false,
+      "is_unknown": false,
+      "response_preview": "Severity of hematological adverse events for Imatinib: moderate, severe."
+    },
+    {
+      "timestamp": "2024-01-15T10:34:15.678901",
+      "session_id": "ghi012mno345",
+      "user_message": "Any cautions noted for Nivolumab?",
+      "source_used": "Pharma_Clinical_Trial_Notes.docx",
+      "retrieved_count": 3,
+      "clarification_asked": false,
+      "is_unknown": false,
+      "response_preview": "Nivolumab: Monitor for immune-related adverse reactions. Caution advised in patients with autoimmune conditions."
+    },
+    {
+      "timestamp": "2024-01-15T10:35:00.789012",
+      "session_id": "jkl345pqr678",
+      "user_message": "What's the dosing?",
+      "source_used": "N/A",
+      "retrieved_count": 0,
+      "clarification_asked": true,
+      "is_unknown": false,
+      "response_preview": "Could you specify the drug name so I can answer accurately?"
+    },
+    {
+      "timestamp": "2024-01-15T10:35:30.890123",
+      "session_id": "jkl345pqr678",
+      "user_message": "Metformin",
+      "source_used": "Pharma_Clinical_Trial_AllDrugs.xlsx",
+      "retrieved_count": 25,
+      "clarification_asked": false,
+      "is_unknown": false,
+      "response_preview": "The recommended dose for Metformin is: 500 mg daily, 850 mg daily, 1000 mg twice daily."
+    },
+    {
+      "timestamp": "2024-01-15T10:36:15.901234",
+      "session_id": "mno678stu901",
+      "user_message": "Should I increase my dose of Lisinopril?",
+      "source_used": "N/A",
+      "retrieved_count": 0,
+      "clarification_asked": false,
+      "is_unknown": false,
+      "response_preview": "I can't provide medical or prescriptive guidance. Please consult official label documentation or a qualified healthcare professional."
+    },
+    {
+      "timestamp": "2024-01-15T10:37:00.012345",
+      "session_id": "pqr901vwx234",
+      "user_message": "What's the dose for Tylenol?",
+      "source_used": "N/A",
+      "retrieved_count": 0,
+      "clarification_asked": false,
+      "is_unknown": true,
+      "response_preview": "I don't know based on the available data."
+    },
+    {
+      "timestamp": "2024-01-15T10:38:00.123456",
+      "session_id": "stu234yza567",
+      "user_message": "List all drugs",
+      "source_used": "Pharma_Clinical_Trial_AllDrugs.xlsx",
+      "retrieved_count": 10,
+      "clarification_asked": false,
+      "is_unknown": false,
+      "response_preview": "Available drugs in the database: Aspirin, Atorvastatin, Dapagliflozin, Imatinib, Lisinopril, Metformin, Nivolumab, Oseltamivir, Pembrolizumab, Trastuzumab."
+    },
+    {
+      "timestamp": "2024-01-15T10:39:00.234567",
+      "session_id": "vwx567bcd890",
+      "user_message": "What are the label cautions for Metformin and what's the dose?",
+      "source_used": "Pharma_Clinical_Trial_Notes.docx, Pharma_Clinical_Trial_AllDrugs.xlsx",
+      "retrieved_count": 28,
+      "clarification_asked": false,
+      "is_unknown": false,
+      "response_preview": "The recommended dose for Metformin is: 500 mg daily, 850 mg daily, 1000 mg twice daily. Metformin: Caution in patients with renal impairment. Monitor renal function regularly."
+    }
+  ]
+}
