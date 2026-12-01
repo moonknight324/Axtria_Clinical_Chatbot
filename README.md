@@ -10,6 +10,8 @@ This chatbot enables users to query clinical trial data from two sources:
 
 The system uses semantic search (vector embeddings) for document retrieval and intelligent query routing to select the appropriate data source based on the query type.
 
+Live Link : https://clinical-chatbot-os27.onrender.com/
+
 ## ✨ Key Features
 
 ### 1. **Grounded Responses**
