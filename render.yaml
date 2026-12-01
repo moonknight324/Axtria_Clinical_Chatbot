@@ -19,12 +19,9 @@ services:
     region: oregon
     autoDeploy: true
     envVars:
-      # Render injects the backend's public URL into the frontend container
+      # Render injects the backend's full HTTPS URL
       - key: BACKEND_URL
         fromService:
           type: web
           name: clinical-chatbot-api
-          property: host
-        # 'host' gives "clinical-chatbot-api.onrender.com"; the app expects a full URL
-      - key: BACKEND_URL_SCHEME
-        value: https
+          property: hostWithHttps
