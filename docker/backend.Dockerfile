@@ -9,6 +9,9 @@ WORKDIR /app
 
 # Install dependencies first (cached layer)
 COPY clinical_chatbot/requirements.txt /app/clinical_chatbot/requirements.txt
+# Install CPU-only torch first (PyPI default pulls multi-GB CUDA wheels on Linux),
+# then the rest of the requirements (sentence-transformers sees torch as satisfied)
+RUN pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu
 RUN pip install --no-cache-dir -r /app/clinical_chatbot/requirements.txt
 
 # Pre-download the embedding model into the image so container boots are fast
