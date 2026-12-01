@@ -1,0 +1,30 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+services:
+  # FastAPI backend
+  - type: web
+    name: clinical-chatbot-api
+    runtime: docker
+    dockerfilePath: ./docker/backend.Dockerfile
+    plan: standard   # 2GB RAM - needed for torch + embedding model
+    region: oregon
+    healthCheckPath: /health
+    autoDeploy: true
+
+  # Streamlit frontend
+  - type: web
+    name: clinical-chatbot-ui
+    runtime: docker
+    dockerfilePath: ./docker/frontend.Dockerfile
+    plan: starter    # 512MB is plenty for the UI
+    region: oregon
+    autoDeploy: true
+    envVars:
+      # Render injects the backend's public URL into the frontend container
+      - key: BACKEND_URL
+        fromService:
+          type: web
+          name: clinical-chatbot-api
+          property: host
+        # 'host' gives "clinical-chatbot-api.onrender.com"; the app expects a full URL
+      - key: BACKEND_URL_SCHEME
+        value: https

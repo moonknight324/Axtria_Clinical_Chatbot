@@ -5,9 +5,16 @@ import streamlit as st
 import requests
 import uuid
 from datetime import datetime
+import os
 
-# Configuration
-API_URL = "http://localhost:8000"
+# Configuration - backend URL can be overridden via BACKEND_URL env var.
+# Render's blueprint injects a bare hostname (e.g. "clinical-chatbot-api.onrender.com"),
+# so add the scheme if missing.
+API_URL = os.environ.get("BACKEND_URL", "http://localhost:8000").rstrip("/")
+if not API_URL.startswith(("http://", "https://")):
+    API_URL = f"http://{API_URL}" if os.environ.get("BACKEND_URL_SCHEME") != "https" else f"https://{API_URL}"
+if API_URL.startswith("http://") and ".onrender.com" in API_URL:
+    API_URL = API_URL.replace("http://", "https://", 1)  # Render enforces HTTPS
 
 # Page config
 st.set_page_config(
